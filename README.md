@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-I’m **Siyuan Niu**, an undergraduate in **Mechatronics** at [Shandong University of Science and Technology](https://en.sdust.edu.cn/).
+I’m **Siyuan (Chloe) Niu**, an undergraduate in **Mechatronics** at [Shandong University of Science and Technology](https://en.sdust.edu.cn/).
 
 [niusiyuan05@gmail.com](mailto:niusiyuan05@gmail.com) &nbsp; · &nbsp; [Kaggle](https://www.kaggle.com/onlytimeknows)
 
